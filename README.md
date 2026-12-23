@@ -1,4 +1,4 @@
-# Supply Chain Dataset Analysis & Predictive Modeling Dashboard
+# 🚚 Supply Chain Dataset Analysis & Predictive Modeling Dashboard
 
 An end-to-end supply chain analytics, data warehousing, business intelligence, and machine learning project built with SQL Server, Microsoft Power BI, and Python (Scikit-learn) to analyze sales, profitability, shipping delays, order cancellations, and predictive risk modeling on the **DataCo Smart Supply Chain** dataset (2015–2018). The project also includes a live website, the Live Website, at https://supplypulse.de.deplexo.com/ (built by Mohamed Salah), and a standalone interactive HTML Simple Page (`Website/Simple Page/Website.html`) supporting full client-side CSV exploration, bilingual (Arabic/English) views, and live order entry.
 
